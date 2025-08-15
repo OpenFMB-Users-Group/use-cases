@@ -12,9 +12,8 @@ There is also 1 supplementary document referenced by all of the above use cases:
 
 * [Information Exchanged][2]
 
-[1]: https://github.com/OpenFMB-Users-Group/use-cases/blob/bbfca6d8de643417cda99cedf2d9c3765f18f25f/DERCircuitSegmentManagement.pdf
-[2]: https://github.com/OpenFMB-Users-Group/use-cases/blob/bbfca6d8de643417cda99cedf2d9c3765f18f25f/OpenFMBUseCaseInformationExchanged.pdf
-
+[1]: v2.2.0/DERCircuitSegmentManagement.pdf
+[2]: v2.2.0/OpenFMBUseCaseInformationExchanged.pdf
 ## Short descriptions of the use cases
 
 Below is a short description of each individual use case listed above. For detailed information, please download the relevant use case PDF from the repository.
